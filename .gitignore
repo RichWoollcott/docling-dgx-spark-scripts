@@ -1,0 +1,15 @@
+# PDF input files (users bring their own)
+input_pdfs/*.pdf
+
+# Processing output
+output/*.md
+output/*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
